@@ -1,14 +1,12 @@
-# Environment information
-
-## Requirements
+# Requirements
 
 - Python version 3.7+
 
-## Dependencies
+# Dependencies
 
 - [JPype](https://github.com/jpype-project/jpype)
 
-## Install
+# Install
 
 ``` bash
 python3 -m pip install JPype1
