@@ -1,1 +1,3 @@
-Welcome to the OpenSCP-Python wiki!
+# Project documentation
+* [Environment](https://github.com/Samsung/OpenSCP-Python/wiki/Environment)
+* [Usage example](https://github.com/Samsung/OpenSCP-Python/wiki/Usage-example)
