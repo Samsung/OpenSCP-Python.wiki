@@ -6,7 +6,7 @@
 # Improvements
 
 ## Open Source
-- [ ] Configure CI
+- [ ] Configure CI ([#8](https://github.com/Samsung/OpenSCP-Python/issues/8))
 - [ ] Configure relevant GitHub badges
 
 ## Implementation
