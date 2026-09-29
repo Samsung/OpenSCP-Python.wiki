@@ -24,6 +24,7 @@ TBD
 
 ## Documentation
 - [ ] Link repositories one to another, link with SR Blog articles
+- [ ] Add CONTRIBUTING.md with information about how to build, test, and deploy the package
 - [ ] Ensure that README is understandable and easy to use for outside reader
 - [ ] Extract features list from specification, mark implemented and not implemented
 - [ ] Integrate diagrams into Wiki, add link in README
